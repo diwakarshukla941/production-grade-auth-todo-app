@@ -11,6 +11,7 @@ A full-stack MERN application featuring secure authentication, email verificatio
 
 
 
+
 ### Authentication -> 
 * User Registration
 * Email Verification via JWT Token
